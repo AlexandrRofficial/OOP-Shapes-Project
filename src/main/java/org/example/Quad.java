@@ -5,6 +5,7 @@ public class Quad extends Shape implements Drawable {
     public String getName() {
         return "Quad";
     }
+    
     public void draw() {
         System.out.println("Quad was drawn");
     }

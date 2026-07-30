@@ -5,6 +5,7 @@ public class Pentagon extends Shape implements Drawable{
     public String getName() {
         return "Pentagon";
     }
+    
     public void draw() {
         System.out.println("Pentagon was drawn");
     }
